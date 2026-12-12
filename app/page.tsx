@@ -36,7 +36,7 @@ export default function Page() {
   return <main style={{ minHeight: "100vh", background: colors.bg, color: colors.ink, display: "flex", fontFamily: "Arial, sans-serif", transition: "background .2s" }}>
     <aside className={mobileMenu ? "sidebar open" : "sidebar"} style={{ background: colors.panel, borderRight: "1px solid "+(dark?"#333":"#e7e2dc") }}>
       <div style={{ display:"flex",alignItems:"center",gap:12,padding:"22px 18px 30px" }}>
-        <img src="/icon.svg" width="42" height="42" style={{borderRadius:12}} alt="DM"/>
+        <img src="./icon.svg" width="42" height="42" style={{borderRadius:12}} alt="DM"/>
         <div><b style={{fontSize:19,letterSpacing:-.6}}>DailyMood</b><div style={{fontSize:11,opacity:.55,marginTop:3}}>ТВОЙ ГОД В НАСТРОЕНИИ</div></div>
         <button className="mobile-close" onClick={()=>setMobileMenu(false)} aria-label="Закрыть"><X size={20}/></button>
       </div>

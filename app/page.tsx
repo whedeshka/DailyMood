@@ -36,7 +36,7 @@ export default function Page() {
   return <main style={{ minHeight: "100vh", background: colors.bg, color: colors.ink, display: "flex", fontFamily: "Arial, sans-serif", transition: "background .2s" }}>
     <aside className={mobileMenu ? "sidebar open" : "sidebar"} style={{ background: colors.panel, borderRight: "1px solid "+(dark?"#333":"#e7e2dc") }}>
       <div style={{ display:"flex",alignItems:"center",gap:12,padding:"22px 18px 30px" }}>
-        <img src="./icon.svg" width="42" height="42" style={{borderRadius:12}} alt="DM"/>
+        <img src="./dailymood-avatar.webp" width="42" height="42" style={{borderRadius:12,objectFit:"cover"}} alt="DailyMood"/>
         <div><b style={{fontSize:19,letterSpacing:-.6}}>DailyMood</b><div style={{fontSize:11,opacity:.55,marginTop:3}}>ТВОЙ ГОД В НАСТРОЕНИИ</div></div>
         <button className="mobile-close" onClick={()=>setMobileMenu(false)} aria-label="Закрыть"><X size={20}/></button>
       </div>
@@ -46,7 +46,7 @@ export default function Page() {
     <section style={{flex:1,minWidth:0}}>
       <header style={{height:76,display:"flex",alignItems:"center",justifyContent:"space-between",padding:"0 clamp(16px,4vw,48px)",borderBottom:"1px solid "+(dark?"#333":"#e7e2dc"),background:colors.panel}}>
         <div style={{display:"flex",alignItems:"center",gap:12}}><button className="mobile-menu" onClick={()=>setMobileMenu(true)} aria-label="Меню"><Menu/></button><span style={{fontSize:14,opacity:.6}}>Личный дневник /</span><b>{section}</b></div>
-        <div style={{display:"flex",alignItems:"center",gap:16}}><button className="icon-btn" onClick={()=>setDark(!dark)} aria-label="Переключить тему">{dark?<Sun size={19}/>:<Moon size={19}/>}</button><CircleUserRound size={23}/></div>
+        <div style={{display:"flex",alignItems:"center",gap:16}}><button className="icon-btn" onClick={()=>setDark(!dark)} aria-label="Переключить тему">{dark?<Sun size={19}/>:<Moon size={19}/>}</button><img src="./dailymood-avatar.webp" width="34" height="34" style={{borderRadius:"50%",objectFit:"cover",border:"1px solid "+(dark?"#555":"#ddd")}} alt="Аватар DailyMood"/></div>
       </header>
       <div style={{maxWidth:1180,margin:"0 auto",padding:"clamp(20px,4vw,42px)"}}>
         {section==="Главная" && <><div style={{marginBottom:26}}><div style={{fontSize:13,opacity:.58,marginBottom:8}}>ВОСКРЕСЕНЬЕ, 13 ДЕКАБРЯ 2026</div><h1 style={{fontSize:"clamp(27px,4vw,36px)",margin:"0 0 8px",letterSpacing:-1}}>Хорошо, что ты здесь.</h1><p style={{margin:0,opacity:.62}}>Каждый день — часть твоей истории.</p></div>

@@ -27,3 +27,12 @@ Open http://localhost:3000.
 2. Implement the 12 original day-rating categories.
 3. Build persistent calendar entries and private notes.
 4. Add opt-in statistics sharing and friend comparison.
+
+
+## GitHub Pages deployment
+
+The project is configured for static export. GitHub Actions builds the site and publishes the `out/` directory on every push to `main`.
+
+After the first successful workflow run, enable **Settings → Pages → Build and deployment → GitHub Actions** if GitHub has not selected it automatically.
+
+The expected project URL is https://whedeshka.github.io/DailyMood/.
